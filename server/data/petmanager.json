@@ -1,0 +1,430 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Marina Alves",
+      "email": "admin@petmanager.com",
+      "password": "admin123",
+      "role": "Administrador"
+    },
+    {
+      "id": 2,
+      "name": "Dra. Helena Costa",
+      "email": "vet@petmanager.com",
+      "password": "vet123",
+      "role": "Veterinario"
+    },
+    {
+      "id": 3,
+      "name": "Paula Lima",
+      "email": "estoque@petmanager.com",
+      "password": "estoque123",
+      "role": "Estoque"
+    },
+    {
+      "id": 4,
+      "name": "Rafa Nunes",
+      "email": "recepcao@petmanager.com",
+      "password": "recepcao123",
+      "role": "Recepcao"
+    },
+    {
+      "id": 5,
+      "name": "Bruno Reis",
+      "email": "financeiro@petmanager.com",
+      "password": "financeiro123",
+      "role": "Financeiro"
+    }
+  ],
+  "animals": [
+    {
+      "id": 1,
+      "name": "Luna",
+      "species": "Canino",
+      "breed": "SRD",
+      "sex": "Femea",
+      "age": "3 anos",
+      "weight": 18.4,
+      "status": "Em tratamento",
+      "criticality": "Moderado",
+      "entryDate": "2026-05-02",
+      "bed": "B-02",
+      "foodCost": 186,
+      "notes": "Ferida em membro posterior, medicacao diaria."
+    },
+    {
+      "id": 2,
+      "name": "Ravi",
+      "species": "Felino",
+      "breed": "Siames",
+      "sex": "Macho",
+      "age": "8 meses",
+      "weight": 4.2,
+      "status": "Triagem",
+      "criticality": "Alto",
+      "entryDate": "2026-05-20",
+      "bed": "B-01",
+      "foodCost": 112,
+      "notes": "Apatia, febre e suspeita de infeccao respiratoria."
+    },
+    {
+      "id": 3,
+      "name": "Nina",
+      "species": "Canino",
+      "breed": "Poodle",
+      "sex": "Femea",
+      "age": "7 anos",
+      "weight": 8.7,
+      "status": "Em isolamento",
+      "criticality": "Alto",
+      "entryDate": "2026-04-29",
+      "bed": "ISO-01",
+      "foodCost": 148,
+      "notes": "Isolamento por dermatofitose, aguardando liberacao."
+    },
+    {
+      "id": 4,
+      "name": "Theo",
+      "species": "Felino",
+      "breed": "SRD",
+      "sex": "Macho",
+      "age": "2 anos",
+      "weight": 5.6,
+      "status": "Alta clinica",
+      "criticality": "Baixo",
+      "entryDate": "2026-03-18",
+      "bed": "Sem leito",
+      "foodCost": 124,
+      "notes": "Clinicamente estavel, pendencia vacinal antes da adocao."
+    },
+    {
+      "id": 5,
+      "name": "Bento",
+      "species": "Canino",
+      "breed": "Labrador",
+      "sex": "Macho",
+      "age": "5 anos",
+      "weight": 27.8,
+      "status": "Disponivel para adocao",
+      "criticality": "Baixo",
+      "entryDate": "2026-02-11",
+      "bed": "Sem leito",
+      "foodCost": 232,
+      "notes": "Alta completa e comportamento sociavel."
+    }
+  ],
+  "medications": [
+    {
+      "id": "amoxi",
+      "name": "Amoxicilina",
+      "type": "Antibiotico",
+      "active": "Amoxicilina",
+      "doseMgKg": 12.5,
+      "concentrationMgMl": 50,
+      "unit": "ml",
+      "stock": 42,
+      "minStock": 18,
+      "lot": "AMX-3921",
+      "expiresAt": "2026-10-12",
+      "costPerUnit": 3.4
+    },
+    {
+      "id": "melox",
+      "name": "Meloxicam",
+      "type": "Anti-inflamatorio",
+      "active": "Meloxicam",
+      "doseMgKg": 0.1,
+      "concentrationMgMl": 1.5,
+      "unit": "ml",
+      "stock": 12,
+      "minStock": 10,
+      "lot": "MLX-1042",
+      "expiresAt": "2026-07-30",
+      "costPerUnit": 6.1
+    },
+    {
+      "id": "v10",
+      "name": "Vacina V10",
+      "type": "Vacina",
+      "active": "Polivalente canina",
+      "doseMgKg": null,
+      "concentrationMgMl": null,
+      "unit": "dose",
+      "stock": 0,
+      "minStock": 8,
+      "lot": "V10-0019",
+      "expiresAt": "2026-09-20",
+      "costPerUnit": 38
+    },
+    {
+      "id": "antirrabica",
+      "name": "Antirrabica",
+      "type": "Vacina",
+      "active": "Virus rabico inativado",
+      "doseMgKg": null,
+      "concentrationMgMl": null,
+      "unit": "dose",
+      "stock": 16,
+      "minStock": 10,
+      "lot": "RAB-7780",
+      "expiresAt": "2027-01-08",
+      "costPerUnit": 24
+    },
+    {
+      "id": "vermifugo",
+      "name": "Vermifugo Plus",
+      "type": "Antiparasitario",
+      "active": "Praziquantel",
+      "doseMgKg": 5,
+      "concentrationMgMl": 25,
+      "unit": "ml",
+      "stock": 28,
+      "minStock": 12,
+      "lot": "VRM-6603",
+      "expiresAt": "2026-08-18",
+      "costPerUnit": 2.7
+    }
+  ],
+  "treatments": [
+    {
+      "id": 1,
+      "animalId": 1,
+      "name": "Antibioticoterapia pos-ferida",
+      "medicationId": "amoxi",
+      "status": "Em aberto",
+      "startedAt": "2026-05-03",
+      "expectedEnd": "2026-05-26"
+    },
+    {
+      "id": 2,
+      "animalId": 3,
+      "name": "Tratamento antifungico",
+      "medicationId": "vermifugo",
+      "status": "Em aberto",
+      "startedAt": "2026-05-01",
+      "expectedEnd": "2026-06-01"
+    },
+    {
+      "id": 3,
+      "animalId": 5,
+      "name": "Cicatrizacao de castracao",
+      "medicationId": "melox",
+      "status": "Concluido",
+      "startedAt": "2026-04-08",
+      "expectedEnd": "2026-04-15"
+    }
+  ],
+  "vaccinations": [
+    {
+      "id": 1,
+      "animalId": 1,
+      "vaccine": "V10",
+      "medicationId": "v10",
+      "status": "Pendente",
+      "dueDate": "2026-05-28"
+    },
+    {
+      "id": 2,
+      "animalId": 4,
+      "vaccine": "V10",
+      "medicationId": "v10",
+      "status": "Pendente",
+      "dueDate": "2026-05-25"
+    },
+    {
+      "id": 3,
+      "animalId": 4,
+      "vaccine": "Antirrabica",
+      "medicationId": "antirrabica",
+      "status": "Aplicada",
+      "dueDate": "2026-04-12"
+    },
+    {
+      "id": 4,
+      "animalId": 5,
+      "vaccine": "Antirrabica",
+      "medicationId": "antirrabica",
+      "status": "Aplicada",
+      "dueDate": "2026-04-18"
+    }
+  ],
+  "attendances": [
+    {
+      "id": 1,
+      "animalId": 1,
+      "date": "2026-05-21 10:30",
+      "type": "Consulta",
+      "vet": "Dra. Helena Costa",
+      "anamnesis": "Tutor relata claudicacao e lambedura excessiva.",
+      "evolution": "Ferida limpa, sem secrecao. Manter curativo e antibiotico.",
+      "exams": "Hemograma",
+      "diagnosis": "Laceracao infectada em remissao",
+      "status": "Em acompanhamento"
+    },
+    {
+      "id": 2,
+      "animalId": 2,
+      "date": "2026-05-22 08:10",
+      "type": "Triagem",
+      "vet": "Dr. Marcos Vale",
+      "anamnesis": "Animal resgatado com febre e secrecao nasal.",
+      "evolution": "Coleta de exame e observacao por 6 horas.",
+      "exams": "Teste FIV/FeLV",
+      "diagnosis": "Suspeita respiratoria",
+      "status": "Aberto"
+    },
+    {
+      "id": 3,
+      "animalId": 5,
+      "date": "2026-05-12 15:20",
+      "type": "Retorno",
+      "vet": "Dra. Helena Costa",
+      "anamnesis": "Revisao de alta.",
+      "evolution": "Sem dor, apetite normal, liberado para adocao.",
+      "exams": "Sem exames",
+      "diagnosis": "Alta clinica",
+      "status": "Finalizado"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "animalId": 1,
+      "date": "2026-05-23T09:00",
+      "type": "Retorno",
+      "professional": "Dra. Helena Costa",
+      "priority": "Media",
+      "status": "Agendado"
+    },
+    {
+      "id": 2,
+      "animalId": 3,
+      "date": "2026-05-23T11:30",
+      "type": "Reavaliacao",
+      "professional": "Dr. Marcos Vale",
+      "priority": "Alta",
+      "status": "Agendado"
+    },
+    {
+      "id": 3,
+      "animalId": 4,
+      "date": "2026-05-24T14:00",
+      "type": "Vacinacao",
+      "professional": "Enf. Paula Lima",
+      "priority": "Baixa",
+      "status": "Bloqueado por estoque"
+    }
+  ],
+  "beds": [
+    {
+      "id": 1,
+      "code": "B-01",
+      "sector": "Clinica",
+      "animalId": 2
+    },
+    {
+      "id": 2,
+      "code": "B-02",
+      "sector": "Clinica",
+      "animalId": 1
+    },
+    {
+      "id": 3,
+      "code": "B-03",
+      "sector": "Cirurgia",
+      "animalId": null
+    },
+    {
+      "id": 4,
+      "code": "ISO-01",
+      "sector": "Isolamento",
+      "animalId": 3
+    },
+    {
+      "id": 5,
+      "code": "OBS-01",
+      "sector": "Observacao",
+      "animalId": null
+    },
+    {
+      "id": 6,
+      "code": "REC-01",
+      "sector": "Recuperacao",
+      "animalId": null
+    }
+  ],
+  "movements": [
+    {
+      "id": 1,
+      "medicationId": "amoxi",
+      "animalId": 1,
+      "type": "saida",
+      "quantity": 6,
+      "date": "2026-05-21 10:40",
+      "reason": "Atendimento #1"
+    },
+    {
+      "id": 2,
+      "medicationId": "melox",
+      "animalId": 5,
+      "type": "saida",
+      "quantity": 2,
+      "date": "2026-05-12 15:40",
+      "reason": "Retorno pos-cirurgico"
+    },
+    {
+      "id": 3,
+      "medicationId": "antirrabica",
+      "animalId": 5,
+      "type": "saida",
+      "quantity": 1,
+      "date": "2026-04-18 09:00",
+      "reason": "Vacinacao"
+    }
+  ],
+  "examCosts": [
+    {
+      "id": 1,
+      "animalId": 1,
+      "label": "Hemograma",
+      "value": 76
+    },
+    {
+      "id": 2,
+      "animalId": 2,
+      "label": "Teste FIV/FeLV",
+      "value": 118
+    },
+    {
+      "id": 3,
+      "animalId": 3,
+      "label": "Raspado dermatologico",
+      "value": 92
+    },
+    {
+      "id": 4,
+      "animalId": 5,
+      "label": "Revisao cirurgica",
+      "value": 64
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": 1,
+      "at": "2026-05-22 08:30",
+      "user": "Sistema",
+      "role": "Sistema",
+      "action": "Carga inicial dos dados demonstrativos."
+    }
+  ],
+  "statusHistory": [
+    {
+      "id": 1,
+      "animalId": 5,
+      "from": "Alta clinica",
+      "to": "Disponivel para adocao",
+      "at": "2026-05-12 15:40",
+      "user": "Dra. Helena Costa"
+    }
+  ]
+}
